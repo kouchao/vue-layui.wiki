@@ -1,7 +1,7 @@
 
 >详情见layui 只补充新增的
 ``` html
-<layui-button type="disabled" size="lg" radius icon="fa fa-bolt" right>button</layui-button>
+<layui-btn type="disabled" size="lg" radius icon="fa fa-bolt" right>button</layui-btn>
 ```
 * type: 按钮主题 默认是default 
 * size: layui 2.2.0统一后的规范
